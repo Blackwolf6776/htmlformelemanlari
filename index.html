@@ -1,0 +1,178 @@
+<!DOCTYPE html>
+<html lang="tr">
+<head>
+    <meta charset="UTF-8">
+    <title>HTML Form Elemanları Anlatımı</title>
+
+    <style>
+        body {
+            font-family: Arial, sans-serif;
+            background-color: #f0f0f0;
+        }
+
+        .container {
+            width: 900px;
+            margin: 30px auto;
+            background-color: #ffffff;
+            padding: 20px;
+            border: 1px solid #ccc;
+        }
+
+        h1 {
+            text-align: center;
+        }
+
+        h2 {
+            margin-top: 30px;
+            border-bottom: 1px solid #ccc;
+        }
+
+        p {
+            margin-top: 5px;
+        }
+
+        .example {
+            background-color: #f7f7f7;
+            border: 1px solid #ddd;
+            padding: 10px;
+            margin-top: 10px;
+        }
+
+        label {
+            display: block;
+            margin-top: 8px;
+        }
+
+        input, textarea, select, button {
+            margin-top: 5px;
+        }
+    </style>
+</head>
+<body>
+
+<div class="container">
+
+    <h1>HTML Form Elemanları</h1>
+
+    <h2>1) &lt;form&gt;</h2>
+    <p>
+        Form etiketi, sayfadaki tüm form elemanlarını kapsar.
+        Kullanıcıdan alınan bilgilerin nereye ve nasıl gönderileceğini belirler.
+    </p>
+    <div class="example">
+        <form>
+            <input type="text" placeholder="Form içi örnek">
+        </form>
+    </div>
+
+    <h2>2) &lt;input&gt;</h2>
+    <p>
+        Kullanıcıdan veri almak için kullanılır. Türü <b>type</b> özelliği ile belirlenir.
+    </p>
+
+    <div class="example">
+        <label>Metin Girişi:</label>
+        <input type="text" placeholder="Adınızı giriniz">
+
+        <label>Şifre:</label>
+        <input type="password">
+
+        <label>E-posta:</label>
+        <input type="email">
+
+        <label>Sayı:</label>
+        <input type="number">
+
+        <label>Cinsiyet:</label>
+        <input type="radio" name="cinsiyet"> Erkek
+        <input type="radio" name="cinsiyet"> Kadın
+
+        <label>Hobiler:</label>
+        <input type="checkbox"> Kitap
+        <input type="checkbox"> Spor
+
+        <br><br>
+        <input type="submit" value="Gönder">
+        <input type="reset" value="Temizle">
+    </div>
+
+    <h2>3) &lt;textarea&gt;</h2>
+    <p>
+        Uzun metinlerin girilmesi için kullanılır. Yorum ve açıklama alanlarında tercih edilir.
+    </p>
+    <div class="example">
+        <textarea rows="4" cols="40">Mesajınızı yazın</textarea>
+    </div>
+
+    <h2>4) &lt;select&gt; ve &lt;option&gt;</h2>
+    <p>
+        Açılır liste oluşturmak için kullanılır.
+    </p>
+    <div class="example">
+        <select>
+            <option>İstanbul</option>
+            <option>Ankara</option>
+            <option>İzmir</option>
+        </select>
+    </div>
+
+    <h2>5) &lt;label&gt;</h2>
+    <p>
+        Form elemanlarının ne işe yaradığını belirtmek için kullanılır.
+        Tıklamayı kolaylaştırır.
+    </p>
+    <div class="example">
+        <label for="ad">Ad Soyad:</label>
+        <input type="text" id="ad">
+    </div>
+
+    <h2>6) &lt;button&gt;</h2>
+    <p>
+        Buton oluşturmak için kullanılır. Gönderme veya temizleme işlemleri yapılabilir.
+    </p>
+    <div class="example">
+        <button type="submit">Gönder</button>
+        <button type="reset">Temizle</button>
+    </div>
+
+    <h2>7) &lt;fieldset&gt; ve &lt;legend&gt;</h2>
+    <p>
+        Formu gruplara ayırmak için kullanılır.
+    </p>
+    <div class="example">
+        <fieldset>
+            <legend>Kişisel Bilgiler</legend>
+            <input type="text" placeholder="Ad">
+        </fieldset>
+    </div>
+
+    <h2>8) &lt;datalist&gt;</h2>
+    <p>
+        Kullanıcı yazı yazarken öneri listesi sunar.
+    </p>
+    <div class="example">
+        <input list="sehirler" placeholder="Şehir yazınız">
+        <datalist id="sehirler">
+            <option value="İstanbul">
+            <option value="Ankara">
+            <option value="İzmir">
+        </datalist>
+    </div>
+
+    <h2>9) Basit Örnek Form</h2>
+    <div class="example">
+        <form>
+            <label>Ad:</label>
+            <input type="text"><br><br>
+
+            <label>Şifre:</label>
+            <input type="password"><br><br>
+
+            <input type="submit" value="Gönder">
+        </form>
+    </div>
+
+</div>
+
+</body>
+</html>
